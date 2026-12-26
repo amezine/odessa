@@ -1,5 +1,5 @@
 function demo_ukf_dream7()
-% DEMO_UKF_DREAM7 End-to-end Approach 1 demo in GNU Octave:
+% DEMO_UKF_DREAM7 End-to-end standalone demo in GNU Octave:
 %   1. Simulate a 2-gene GRN (DREAM7 model 1 equations) under two conditions
 %      (unperturbed + knock-down of gene 1)
 %   2. Estimate promoter strengths (gamma1, gamma2) and protein degradation (k)

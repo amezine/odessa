@@ -1,4 +1,4 @@
-# Standalone Octave Implementation (Approach 1)
+# Standalone Octave Implementation
 
 This folder implements the core numerical and active-learning pipeline from the thesis directly in GNU Octave using `lsode-adams` (compiled Fortran ODEPACK) and reusing `extern/ekfukf` (`ukf_predict1`, `ukf_update1`), avoiding the MATLAB-only OO framework in `src/` (`dynamicprops`, `events`, `timeseries`, etc.).
 

@@ -1,5 +1,5 @@
 function results = demo_dream7_active_learning()
-% DEMO_DREAM7_ACTIVE_LEARNING End-to-end Step 2 + Step 3 demonstration in Octave.
+% DEMO_DREAM7_ACTIVE_LEARNING End-to-end DREAM7 active-learning demonstration in Octave.
 %
 % Uses lsode-adams throughout and runs two checks:
 %   1. DREAM7 Model 1 full-scale verification (9 genes, 18 states, 13 edges, 45 params)
