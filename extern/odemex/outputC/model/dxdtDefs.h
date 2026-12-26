@@ -1,0 +1,13 @@
+
+#define N_STATES      4
+#define N_PARAMS      17
+#define N_INPUTS      0
+#define SOLVER        1
+#define BLOCK_SIZE    5000
+#define MAX_CONV_FAIL 100000000
+#define MAX_STEPS     1000000000
+#define MAX_ERRFAILS  100000
+#define MIN_STEPSIZE  0.000000000000010000000000000000
+
+#define FIXEDRANGE
+

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the thesis."
+type: software
+title: "EDEN and ODESSA: Matlab code of the PhD thesis"
+abstract: >-
+  Matlab code written for the thesis "Design of experiments by active learning
+  for the identification of dynamical biological systems": symbolic models of
+  gene regulatory networks, simulation, parameter estimation and sequential
+  design of experiments.
+authors:
+  - family-names: Mezine
+    given-names: Adel
+version: 1.0.0
+license: GPL-3.0-or-later
+preferred-citation:
+  type: thesis
+  thesis-type: PhD thesis
+  title: "Conduite d'expériences par apprentissage actif pour l'identification de systèmes dynamiques biologiques"
+  authors:
+    - family-names: Mezine
+      given-names: Adel
+  institution:
+    name: "Université Paris-Saclay"
+  year: 2016
+  url: "https://theses.fr/2016SACLE030"
+  notes: "In French. NNT: 2016SACLE030"
