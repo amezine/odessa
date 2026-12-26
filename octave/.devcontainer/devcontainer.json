@@ -1,0 +1,11 @@
+{
+  "name": "Odessa Octave 8.4.0",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": "."
+  },
+  "workspaceMount": "source=${localWorkspaceFolder}/..,target=/workspace,type=bind",
+  "workspaceFolder": "/workspace/octave",
+  "remoteUser": "ubuntu",
+  "postCreateCommand": "octave-cli --version | head -n 1"
+}
